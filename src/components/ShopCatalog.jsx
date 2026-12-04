@@ -78,6 +78,8 @@ export default function ShopCatalog({
             <div className="relative flex-1 sm:w-64">
               <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
+                id="catalog-search"
+                name="catalog-search"
                 type="search"
                 value={searchQuery}
                 onChange={(e) => onSearchChange(e.target.value)}

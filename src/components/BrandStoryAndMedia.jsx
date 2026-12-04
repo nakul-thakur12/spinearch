@@ -32,11 +32,11 @@ export default function BrandStoryAndMedia() {
                   </a>
                 </div>
               </div>
-              <div className="lg:col-span-6 h-full">
+              <div className="lg:col-span-6 h-full bg-navy-900 flex items-center">
                 <img
                   src={BRAND.bannerWedge}
                   alt="SpineArch Wedge Pillow Wellness"
-                  className="w-full h-full object-cover min-h-[260px]"
+                  className="w-full h-auto object-contain"
                 />
               </div>
             </div>

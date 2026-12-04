@@ -129,9 +129,9 @@ export default function Hero({ onQuickView, onAddToCart }) {
                           : 'bg-white/5 text-slate-300 hover:bg-white/10'
                       }`}
                     >
-                      <p className="text-xs font-extrabold truncate">{item.label}</p>
+                      <p className="text-[11px] sm:text-xs font-extrabold leading-tight">{item.label}</p>
                       <p
-                        className={`text-[11px] truncate ${
+                        className={`hidden sm:block text-[11px] truncate ${
                           active ? 'text-teal-700 font-semibold' : 'text-slate-400'
                         }`}
                       >

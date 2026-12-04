@@ -51,6 +51,8 @@ export default function TrackAndContact() {
 
               <form onSubmit={handleTrackSubmit} className="flex flex-col sm:flex-row gap-2.5">
                 <input
+                  id="track-order-id"
+                  name="orderId"
                   type="text"
                   value={orderInput}
                   onChange={(e) => setOrderInput(e.target.value)}
@@ -256,8 +258,10 @@ export default function TrackAndContact() {
               <form onSubmit={handleContactSubmit} className="mt-6 space-y-4">
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">Your Name</label>
+                    <label htmlFor="contact-name" className="block text-xs font-semibold text-slate-700 mb-1.5">Your Name</label>
                     <input
+                      id="contact-name"
+                      name="name"
                       type="text"
                       required
                       value={contactForm.name}
@@ -267,8 +271,10 @@ export default function TrackAndContact() {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp Number</label>
+                    <label htmlFor="contact-phone" className="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp Number</label>
                     <input
+                      id="contact-phone"
+                      name="phone"
                       type="tel"
                       required
                       value={contactForm.phone}
@@ -280,8 +286,10 @@ export default function TrackAndContact() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1.5">Primary Concern</label>
+                  <label htmlFor="contact-concern" className="block text-xs font-semibold text-slate-700 mb-1.5">Primary Concern</label>
                   <select
+                    id="contact-concern"
+                    name="concern"
                     value={contactForm.concern}
                     onChange={(e) => setContactForm({ ...contactForm, concern: e.target.value })}
                     className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600"
@@ -296,8 +304,10 @@ export default function TrackAndContact() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1.5">Message (Optional)</label>
+                  <label htmlFor="contact-message" className="block text-xs font-semibold text-slate-700 mb-1.5">Message (Optional)</label>
                   <textarea
+                    id="contact-message"
+                    name="message"
                     rows={3}
                     value={contactForm.message}
                     onChange={(e) => setContactForm({ ...contactForm, message: e.target.value })}
